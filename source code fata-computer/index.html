@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fata Computer - Alat Tulis & Fotocopy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <h1>Fata Computer</h1>
+                <p>📍 Psr XIII Tanjung Morawa, Jl. Limau Manis, Limau Manis, Kec. Tj. Morawa</p>
+                <p>Pusat Alat Tulis Kantor & Sekolah + Layanan Fotocopy</p>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#products">Produk</a></li>
+            <li><a href="#fotocopy">Layanan Fotocopy</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="info-section">
+        <div class="container">
+            <h2 class="section-title">Selamat Datang di Fata Computer</h2>
+            <p>Toko terlengkap untuk kebutuhan alat tulis kantor dan sekolah</p>
+            
+            <div class="info-cards">
+                <div class="info-card">
+                    <h3>🕐 Jam Operasional</h3>
+                    <p>Senin - Sabtu: 08.00 - 17.00</p>
+                    <p>Minggu: Tutup</p>
+                </div>
+                <div class="info-card">
+                    <h3>📦 Produk Lengkap</h3>
+                    <p>Alat tulis, kertas, perlengkapan kantor dan sekolah</p>
+                </div>
+                <div class="info-card">
+                    <h3>📄 Layanan Fotocopy</h3>
+                    <p>Cepat, murah, dan berkualitas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2 class="section-title">Produk Kami</h2>
+            
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="🔍 Cari produk...">
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <section id="fotocopy" class="fotocopy-section">
+        <div class="container">
+            <h2 class="section-title">Layanan Fotocopy</h2>
+            
+            <div class="fotocopy-form">
+                <form id="fotocopyForm">
+                    <div class="form-group">
+                        <label>Nama:</label>
+                        <input type="text" name="nama" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>No. Telepon:</label>
+                        <input type="tel" name="telepon" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Ukuran Kertas:</label>
+                        <select name="ukuran" id="ukuran" required>
+                            <option value="">Pilih Ukuran</option>
+                            <option value="a4">A4</option>
+                            <option value="a3">A3</option>
+                            <option value="f4">F4</option>
+                            <option value="legal">Legal</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Jenis:</label>
+                        <select name="jenis" id="jenis" required>
+                            <option value="">Pilih Jenis</option>
+                            <option value="hitam-putih">Hitam Putih</option>
+                            <option value="berwarna">Berwarna</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Jumlah Halaman:</label>
+                        <input type="number" name="jumlah" id="jumlah" min="1" value="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Catatan Tambahan:</label>
+                        <textarea name="catatan" rows="3" placeholder="Contoh: Bolak-balik, dijilid, dll."></textarea>
+                    </div>
+
+                    <div class="price-display">
+                        <h3>Estimasi Harga: Rp <span id="estimasiHarga">0</span></h3>
+                        <p style="font-size: 0.9rem; color: #666; margin-top: 0.5rem;">*Harga dapat berubah</p>
+                    </div>
+
+                    <button type="submit" class="btn" style="width: 100%; padding: 1rem;">Pesan Sekarang</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Hubungi Kami</h2>
+            <p>Untuk informasi lebih lanjut atau pemesanan, silakan hubungi kami</p>
+            
+            <div class="contact-buttons">
+                <a href="https://wa.me/62" class="contact-btn">
+                    <span>💬</span> WhatsApp
+                </a>
+                <a href="https://maps.google.com/?q=Pasar XIII Tanjung Morawa, Jl. Limau Manis, Limau Manis" class="contact-btn map-btn" target="_blank">
+                    <span>📍</span> Lihat Lokasi
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Fata Computer. All Rights Reserved.</p>
+            <p>Psr XIII Tanjung Morawa, Jl. Limau Manis, Limau Manis, Kec. Tj. Morawa</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
